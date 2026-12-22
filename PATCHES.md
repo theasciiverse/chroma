@@ -102,3 +102,11 @@ as for nSnake and Bastet. macOS: not built here.
 - **How to play it, at the top of README.** A short note on installing and
   starting it with av, or from a release archive; the original text follows
   unchanged.
+
+## Windows ARM64
+
+- 1.21-av.3 adds a native Windows ARM64 build (aarch64-pc-windows-gnu),
+  cross-built like the x64 one, with llvm-mingw 20261202 (pinned by
+  sha256) in place of apt's MinGW-w64; no source change.
+- macOS archives in 1.21-av.3 are carried over unchanged from 1.21-av.2 (Mac
+  runners oversubscribed; no Mac-side change).
